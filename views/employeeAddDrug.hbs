@@ -1,0 +1,147 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Learning Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <h2>Drug Validation</h2>
+        </div>
+        <nav>
+         <ul>
+          <li><a href="/employee/dashboard/{{id}}">Dashboard</a></li>
+          <li><a href="/drugs">Drugs</a></li>
+          <li><a href="/employee-add-drug">Add Drugs</a></li>
+          <li><a href="/">Verification</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main>
+        <header>
+          <h1>Welcome {{name}}!</h1>
+          <div class="user-profile">
+            <img src="https://via.placeholder.com/50" alt="User" />
+             <div>
+              <span>{{name}}</span>
+              <br>
+              <span>{{id}}</span>
+            </div>
+          </div>
+        </header>
+        <div>
+          <div class="form-container">
+            <form action="/employee-add-drug" method="post">
+              <h2>Drug Registration</h2>
+
+              <!-- Personal Information Section -->
+              <div class="form-group">
+                <label for="drugName">Drug Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="drugName"
+                  value=""
+                  placeholder="Enter Your Drug Name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="drugType">Drug Type</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="drugType"
+                  placeholder="Enter Drug Type"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="drugType">Drug Registration Code</label>
+                <input
+                  type="number"
+                  id="name"
+                  name="drugCode"
+                  placeholder="Enter Drug Code"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="manufactureDate">Manufacture Date</label>
+                <input
+                  type="date"
+                  id="phone"
+                  name="manufactureDate"
+                  placeholder="Enter your Manufacture Date"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="expiringDate">Expiring Date</label>
+                <input
+                  type="date"
+                  id="email"
+                  name="expiringDate"
+                  placeholder="Enter Your Expiring Date"
+                  required
+                />
+              </div>
+
+              <!-- Course Selection Section -->
+              <div class="form-group">
+                <label for="Manufacturer">Manufacturer</label>
+                <select id="course" name="manufacturer" required>
+                  <option value="" disabled selected>Select Your Manufacturer</option>
+                  <option value="0">Choose a manufacturer</option>
+                  <option value="Getz Pharma Ltd">Getz Pharma ltd</option>
+                  <option value="Servier Laboratoires">
+                    Servier Laboratoires
+                  </option>
+                  <option value="Aurobindo Pharma">Aurobindo Pharma</option>
+                  <option value="GlaxoSmithKline">GlaxoSmithKline</option>
+                  <option value="Novartis">Novartis</option>
+                  <option value="Emzor">Emzor</option>
+                  <option value="Roche">Roche</option>
+                  <option value="CADBURY PHARMACEUTICALS LTD.">
+                    CADBURY PHARMACEUTICALS LTD.
+                  </option>
+                  <option value="Sanofi">Sanofi</option>
+                  <option value="Sun Pharmaceutical Industries">
+                    Sun Pharmaceutical Industries
+                  </option>
+                  <option value="PFIZER Nigeria Ltd.">
+                    PFIZER Nigeria Ltd.
+                  </option>
+                  <option value="RECKITT BENCKISER (NIGERIA) LTD.">
+                    RECKITT BENCKISER (NIGERIA) LTD.
+                  </option>
+                  <option value="Gemini Pharmaceuticals Nigeria Limited">
+                    Gemini Pharmaceuticals Nigeria Limited
+                  </option>
+                  <option value="NIROPHARM">NIROPHARM</option>
+                  <option value="Nalis Pharmaceuticals Limited">
+                    Nalis Pharmaceuticals Limited
+                  </option>
+                </select>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit">Add Up!</button>
+            </form>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,216 @@
+*,
+*::after,
+*::before {
+  padding: 0;
+  font-weight: 600;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+body {
+  background-image: url('../image/istockphoto-1300036753-612x612.jpg');
+  background-position: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.main {
+  display: flex;
+  align-self: flex-start;
+  justify-content: flex-start;
+}
+
+.main .sidenav {
+  border: 1px solid #ccc;
+  width: 250px;
+  height: 100vh;
+  display: flex;
+  /* align-items: flex-start; */
+  justify-content: center;
+  padding: 0.3rem 1rem;
+  
+}
+
+.main .sidenav nav {
+  background: linear-gradient(45deg, #0d1c42, #0a9ceb);
+  height: 100%;
+  width: 100%;
+  border-radius: 10px;
+  padding: 0.4rem 1rem;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.main .sidenav nav ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.main .sidenav nav ul li {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+
+.main .sidenav nav ul li a {
+  color: #fff;
+}
+
+.aside {
+  padding: 1rem 1rem;
+  flex: 1;
+}
+
+.valid-drugs {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 1rem;
+  background: linear-gradient(45deg, #0d1c42, #0a9ceb);
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  /* width: 500px; */
+}
+
+.valid-login {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 1rem;
+  width: 700px;
+  background: linear-gradient(45deg, #0d1c42, #0a9ceb);
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.use-login {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1rem;
+    width: 900px;
+    background: linear-gradient(45deg, #0d1c42, #0a9ceb);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.input-text {
+  border: 1px solid #ccc;
+  padding: 0.2rem 1rem;
+  border: #fff;
+  border-radius: 8px;
+  width: 500px;
+  background-color: #fff;
+  margin: 1rem;
+}
+
+.input-text label,
+p {
+  color: #ccc;
+}
+
+.input-text input[type="text"],
+input[type="password"],
+input[type="number"], input[type="date"], select {
+  border: none;
+  outline: none;
+  font-size: 18px;
+  /* border-bottom: 1px solid #ccc; */
+  width: 100%;
+}
+
+form {
+  display: flex;
+  margin: 1rem 1rem;
+  flex-direction: column;
+  width: 100%;
+}
+
+form button {
+    padding: 1rem;
+    border: none;
+    outline: none;
+    background: #0a9ceb;
+    border-radius: 8px;
+    color: #fff;
+}
+
+form button:hover {
+    background: #0a9ceb;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.form-field__control {
+    border: 1px solid #ccc;
+    padding: 0.2rem 1rem;
+    margin-bottom: 1rem;
+    border: #fff;
+    border-radius: 8px;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+
+.form-field__control input[type="text"],
+input[type="password"],
+input[type="number"] {
+    border: none;
+  outline: none;
+  font-size: 19px;
+  padding: .5rem .2rem;
+  /* border-bottom: 1px solid #ccc; */
+  width: 100%;
+}
+
+.details {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 1rem;
+  margin-top: 1rem;
+  background: linear-gradient(45deg, #0d1c42, #0a9ceb);
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.details p {
+  color: #fff;
+}
+
+.space {
+    margin: 1rem 1rem;
+}
+
+.space .delete {
+    width: 200px;
+    border: none;
+    outline: none;
+    background-color: #0a9ceb;
+    margin: 1rem 0rem;
+    border-radius: 4px;
+    padding: .3rem;
+    
+}
+
+.space .delete:hover {
+    background: #0a9ceb;
+    color: #fff;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+/* nav details */
+.head-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.body-centered {
+  margin: 5rem auto;
+}

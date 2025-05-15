@@ -1,0 +1,60 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drugs validation</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/table.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <h2>All Drugs</h2>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Add Employee</a></li>
+            <li><a href="#">View Employee</a></li>
+            <li><a href="#">Drugs</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main>
+        <header>
+          <h1>Welcome back, Felix!</h1>
+          <div class="user-profile">
+            <img src="https://via.placeholder.com/50" alt="User" />
+            <div>
+              <span>Felix</span>
+              <br />
+              <span>User</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- Dashboard Stats -->
+        <!-- Table Durgs -->
+        <div class="use-login">
+         {{#each employee}}
+          <ul class="details">
+            <p>Name: {{this.name}}</p>
+            <p>Email: {{this.email}}</p>
+          </ul>
+         {{/each}}
+        </div>
+        <section>
+         
+              
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+    
+  </body>
+</html>

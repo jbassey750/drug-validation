@@ -1,0 +1,75 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drugs validation</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/table.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <h2>Drug Validation</h2>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="/employee-Dashboard/{{id}}">Dashboard</a></li>
+            <li><a href="/drugs">Drugs</a></li>
+            <li><a href="/employees">All Employee</a></li>
+            <li><a href="/add-drug/{{id}}">Add Drugs</a></li>
+            <li><a href="/verification">Verification</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main>
+        <header>
+          <h1>Welcome, {{name}}!</h1>
+          <div class="user-profile">
+            <img src="https://via.placeholder.com/50" alt="User" />
+            <div>
+              <span>{{name}}</span>
+              <br />
+              <span>{{id}}</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- Dashboard Stats -->
+         <!-- Table Durgs -->
+        <section>
+          <table>
+            <tr>
+              <th>Name</th>
+              <th>Type</th>
+              <th>Code</th>
+              <th>MFD</th>
+              <th>BB</th>
+              <th>Manufacturer</th>
+              <th>Remove</th>
+            </tr>
+            <tbody>
+              {{#each drug}}
+                <tr>
+                  <td>{{this.drugName}}</td>
+                  <td>{{this.drugType}}</td>
+                  <td>{{this.drugCode}}</td>
+                  <td>{{this.manufactureDate}}</td>
+                  <td>{{this.expiringDate}}</td>
+                  <td>{{this.manufacturer}}</td>
+                  <td>
+                    <button id="deleteDrugs" onclick="deleteDrugs('{{this._id}}')">Remove</button>
+                  </td>
+                </tr>
+              {{/each}}
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+    <script src="/js/delete.js"></script>
+  </body>
+</html>

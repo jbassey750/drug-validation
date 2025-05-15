@@ -1,0 +1,94 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drugs validation</title>
+    <link rel="stylesheet" href="./css/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <h2>Drug Validation</h2>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="/">Verification</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main>
+        <header>
+          <h1>Welcome back, Felix!</h1>
+          <div class="user-profile">
+            <img src="https://via.placeholder.com/50" alt="User" />
+            <div>
+              <span>Felix</span>
+              <br>
+              <span>User</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- Dashboard Stats -->
+        <section class="dashboard-stats">
+          <div class="stat">
+            <h3>Add Drugs</h3>
+            <p>8</p>
+          </div>
+          <div class="stat">
+            <h3>Employees</h3>
+            <p>5</p>
+          </div>
+          <div class="stat">
+            <h3>Total Drug</h3>
+            <p>3</p>
+          </div>
+          <div class="stat">
+            <h3>Saff</h3>
+            <p>6</p>
+          </div>
+        </section>
+
+        <!-- Recent Courses -->
+        <section class="courses">
+          <h2>Recent Drugs</h2>
+          <form action="/verify" method="post">
+            <!-- Personal Information Section -->
+            <div class="form-group">
+              <label for="drug">Drug Code</label>
+              <input
+                type="number"
+                id="drug"
+                name="drugCode"
+                value=""
+                placeholder="Enter Your Drug Verification ID"
+                required
+              />
+            </div>
+            <!-- Submit Button -->
+            <button type="submit">Verify</button>
+          </form>
+        </section>
+
+        <!-- Announcements -->
+        <section class="announcements">
+          <h2>Drugs Verified</h2>
+          <h1>{{status}}</h1>
+          <ul class="details">
+            <li>Name: {{name}}</li>
+            <li>Type: {{type}}</li>
+            <li>Code: {{code}}</li>
+            <li>ManufactureDate: {{manufactureDate}}</li>
+            <li>ExpiringDate: {{expiringDate}}</li>
+            <li>Manufacturer: {{manufacturer}}</li>
+          </ul>
+        </section>
+        
+      </main>
+    </div>
+  </body>
+</html>
